@@ -1,0 +1,6 @@
+{
+  "name": "PER Bill Manager",
+  "description": "Smart, AI-powered utility bill tracker and management platform for Pakistani users (Electricity, Gas, Water).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
